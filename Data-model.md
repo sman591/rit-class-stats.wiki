@@ -3,9 +3,7 @@
 * created_at/update_at (datetime)
 * snapshot_at (datetime)
 * college (varchar)
-* department (varchar)
-* course_id (varchar)
-* data (json)
+* waitlist_data (json)
 
 ### Class data
 `Course`
@@ -15,6 +13,7 @@
 * department (varchar)
 * course_id (varchar)
 * data (json)
+* waitlist_data (json)
 
 ### Watch & notify
 `Watch`
