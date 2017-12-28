@@ -3,7 +3,7 @@
 * created_at/update_at (datetime)
 * snapshot_at (datetime)
 * college (varchar)
-* waitlist_data (json) - json map of every course with waitlist data
+* capacity_data (json) - json map of every course with waitlist data
 
 ### Class data
 `Course`
@@ -13,7 +13,7 @@
 * department (varchar)
 * course_id (varchar)
 * data (json)
-* waitlist_data (json)
+* capacity_data (json)
 
 ### Watch & notify
 `Watch`
