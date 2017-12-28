@@ -3,7 +3,7 @@
 * created_at/update_at (datetime)
 * snapshot_at (datetime)
 * college (varchar)
-* waitlist_data (json)
+* waitlist_data (json) - json map of every course with waitlist data
 
 ### Class data
 `Course`
