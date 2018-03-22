@@ -5,7 +5,7 @@
 * consume_started_at (boolean)
 * consume_finished_at (boolean)
 * college (varchar)
-* snapshot (json) - json array of every course provided in scrape dump
+* courses (json) - json array of every course provided in scrape dump
 
 ### Real-time class data
 `CourseRealTime`
