@@ -1,9 +1,18 @@
+### Consumable data
+`ScrapeSnapshot`
+* created_at/update_at (datetime)
+* snapshot_at (datetime)
+* consume_started_at (boolean)
+* consume_finished_at (boolean)
+* college (varchar)
+* snapshot (json) - json array of every course provided in scrape dump
+
 ### Real-time class data
 `CourseRealTime`
 * created_at/update_at (datetime)
 * snapshot_at (datetime)
 * college (varchar)
-* capacity_data (json) - json map of every course with waitlist data
+* capacity_data (json) - json map of every course -> capacity data
 
 ### Class data
 `Course`
@@ -13,7 +22,7 @@
 * department (varchar)
 * course_id (varchar)
 * data (json)
-* capacity_data (json)
+* capacity_data (json) - most recent capacity data
 
 ### Watch & notify
 `Watch`
