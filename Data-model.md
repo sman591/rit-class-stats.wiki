@@ -2,8 +2,8 @@
 `ScrapeSnapshot`
 * created_at/update_at (datetime)
 * snapshot_at (datetime)
-* consume_started_at (boolean)
-* consume_finished_at (boolean)
+* consume_started_at (datetime)
+* consume_finished_at (datetime)
 * college (varchar)
 * courses (json) - json array of every course provided in scrape dump
 
