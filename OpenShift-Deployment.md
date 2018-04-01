@@ -17,4 +17,8 @@ $ oc rsh dc/postgresql
 $ PGPASSWORD=$POSTGRESQL_ADMIN_PASSWORD psql -h postgresql $POSTGRESQL_DATABASE postgres
 ```
 
-From there, execute `create extension citext;` and quit.
+From there, execute `create extension citext;` and quit. Then, rollout a new web deployment:
+
+```bash
+$ oc rollout latest web
+```
