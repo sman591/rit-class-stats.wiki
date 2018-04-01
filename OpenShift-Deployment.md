@@ -13,8 +13,8 @@ The `citext` extension is required, and can only be enabled via the admin postgr
 SSH into the running PostgreSQL container and open a psql session:
 
 ```bash
-oc rsh dc/postgresql
-PGPASSWORD=$POSTGRESQL_ADMIN_PASSWORD psql -h postgresql $POSTGRESQL_DATABASE postgres
+$ oc rsh dc/postgresql
+$ PGPASSWORD=$POSTGRESQL_ADMIN_PASSWORD psql -h postgresql $POSTGRESQL_DATABASE postgres
 ```
 
 From there, execute `create extension citext;` and quit.
